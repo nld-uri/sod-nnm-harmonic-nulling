@@ -1,0 +1,33 @@
+Backbone comparison (t28): ratio of method median error to closed-frozen-lagged SOD (SODfl), per band
+ noise 0
+   SODsc    115.385   92.857    8.000    1.012
+   ZC         1.000    1.571    5.600    2.588
+   PK         1.000    2.071    6.667    2.235
+   HT        30.000    2.000    1.867    1.294
+   SSMfit     1.000    2.071      nan      nan
+   best non-SOD baseline / SODfl:  1.000  1.571  1.867  1.294   -> above H=0.5: 1.867, 1.294
+ noise 0.0001
+   SODsc     66.667   69.286    8.000    1.012
+   ZC         2.476    2.286    5.600    2.588
+   PK         2.286    2.929    6.667    2.235
+   HT        19.524    2.071    1.867    1.294
+   SSMfit     0.476    2.000      nan      nan
+   best non-SOD baseline / SODfl:  0.476  2.000  1.867  1.294   -> above H=0.5: 1.867, 1.294
+ noise 0.001
+   SODsc      4.000   26.190    8.000    1.012
+   ZC         1.025    2.262    5.733    2.471
+   PK         1.050    2.857    6.667    2.235
+   HT         1.075    0.881    1.933    1.294
+   SSMfit     0.113    1.190      nan      nan
+   best non-SOD baseline / SODfl:  0.113  0.881  1.933  1.294   -> above H=0.5: 1.933, 1.294
+ noise 0.01
+   SODsc      1.195    2.283    5.556    1.106
+   ZC         0.132    0.663    3.333    2.588
+   PK         0.117    0.859    4.074    2.118
+   HT         0.034    0.217    1.111    1.294
+   SSMfit     0.268   19.565      nan      nan
+   best non-SOD baseline / SODfl:  0.034  0.217  1.111  1.294   -> above H=0.5: 1.111, 1.294
+filter bandwidth ratio, SOD/SSM-fit vs single-channel methods: 8/2 = 4
+beta=0.01: rho=0.270 raw=0.0033 turning-point leakage=3.5186e-04 -> raw/leakage = 9.38; floor/beta over all turning-point windows = 0.0352 .. 0.0490
+beta=0.003: rho=0.291 raw=0.0037 turning-point leakage=1.1976e-04 -> raw/leakage = 30.90; floor/beta over all turning-point windows = 0.0399 .. 0.0430
+beta=0.001: rho=0.297 raw=0.0039 turning-point leakage=4.1521e-05 -> raw/leakage = 93.93; floor/beta over all turning-point windows = 0.0415 .. 0.0424

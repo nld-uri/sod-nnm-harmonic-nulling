@@ -1,0 +1,6 @@
+NNM1 a=0.5: Rice/w-1=2.18e-11 (pred from harmonics 2.18e-11); |psi.X3|/|psi.X1|=1.5e-08 vs |X3|/|X1|=3.0e-03; smooth-mode ratio 1.0478, 1st-harmonic ratio 1.0478, max-disp ratio 1.0426
+NNM1 a=1.5: Rice/w-1=1.73e-08 (pred from harmonics 1.73e-08); |psi.X3|/|psi.X1|=3.0e-06 vs |X3|/|X1|=1.8e-02; smooth-mode ratio 1.4893, 1st-harmonic ratio 1.4893, max-disp ratio 1.4388
+NNM1 a=3.0: Rice/w-1=2.59e-07 (pred from harmonics 2.58e-07); |psi.X3|/|psi.X1|=3.7e-05 vs |X3|/|X1|=3.3e-02; smooth-mode ratio 3.3430, 1st-harmonic ratio 3.3430, max-disp ratio 2.9573
+NNM2 a=0.5: Rice/w-1=1.98e-14 (pred from harmonics 2.33e-14); |psi.X3|/|psi.X1|=1.7e-10 vs |X3|/|X1|=9.0e-04; smooth-mode ratio -0.9543, 1st-harmonic ratio -0.9543, max-disp ratio -0.9531
+NNM2 a=1.5: Rice/w-1=1.44e-10 (pred from harmonics 1.44e-10); |psi.X3|/|psi.X1|=1.1e-07 vs |X3|/|X1|=8.3e-03; smooth-mode ratio -0.6660, 1st-harmonic ratio -0.6660, max-disp ratio -0.6597
+NNM2 a=3.0: Rice/w-1=1.35e-08 (pred from harmonics 1.35e-08); |psi.X3|/|psi.X1|=2.7e-06 vs |X3|/|X1|=2.5e-02; smooth-mode ratio -0.2801, 1st-harmonic ratio -0.2801, max-disp ratio -0.2734

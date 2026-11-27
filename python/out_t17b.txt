@@ -1,0 +1,57 @@
+== beta 0.01
+turning points
+  rho=0.270  raw=3.3e-03  leak none=3.5186e-04 SSM-alpha=4.4071e-04 data-alpha=4.4205e-04  (a_hat/alpha-1=1.28e-02)  change SSM/data=+0.2525/+0.2563
+  rho=0.238  raw=2.6e-03  leak none=3.7700e-04 SSM-alpha=4.6837e-04 data-alpha=4.6945e-04  (a_hat/alpha-1=1.01e-02)  change SSM/data=+0.2423/+0.2452
+  rho=0.175  raw=1.5e-03  leak none=4.2624e-04 SSM-alpha=5.2201e-04 data-alpha=5.2263e-04  (a_hat/alpha-1=5.58e-03)  change SSM/data=+0.2247/+0.2262
+  rho=0.110  raw=6.1e-04  leak none=4.6802e-04 SSM-alpha=5.6709e-04 data-alpha=5.6735e-04  (a_hat/alpha-1=2.23e-03)  change SSM/data=+0.2117/+0.2122
+  rho=0.059  raw=1.8e-04  leak none=4.8952e-04 SSM-alpha=5.9015e-04 data-alpha=5.9023e-04  (a_hat/alpha-1=6.41e-04)  change SSM/data=+0.2056/+0.2057
+zero crossings
+  rho=0.276  raw=3.4e-03  leak none=1.1151e-03 SSM-alpha=8.6308e-04 data-alpha=8.5983e-04  (a_hat/alpha-1=1.33e-02)  change SSM/data=-0.2260/-0.2289
+  rho=0.244  raw=2.8e-03  leak none=1.0969e-03 SSM-alpha=8.4409e-04 data-alpha=8.4150e-04  (a_hat/alpha-1=1.06e-02)  change SSM/data=-0.2304/-0.2328
+  rho=0.179  raw=1.6e-03  leak none=1.0599e-03 SSM-alpha=8.0514e-04 data-alpha=8.0370e-04  (a_hat/alpha-1=5.84e-03)  change SSM/data=-0.2403/-0.2417
+  rho=0.112  raw=6.4e-04  leak none=1.0260e-03 SSM-alpha=7.7001e-04 data-alpha=7.6943e-04  (a_hat/alpha-1=2.33e-03)  change SSM/data=-0.2495/-0.2501
+  rho=0.060  raw=1.9e-04  leak none=1.0105e-03 SSM-alpha=7.5395e-04 data-alpha=7.5378e-04  (a_hat/alpha-1=6.72e-04)  change SSM/data=-0.2539/-0.2541
+min over psi of |psi^T H3|/|psi^T H1| (complex harmonics):
+  rho=0.27: min leak=1.5e-05  |B3|/|A3|=4.0e-03  angle(A3,B3)=69.2
+  rho=0.17: min leak=6.5e-06  |B3|/|A3|=4.2e-03  angle(A3,B3)=59.7
+  rho=0.11: min leak=2.8e-06  |B3|/|A3|=4.4e-03  angle(A3,B3)=55.9
+  rho=0.06: min leak=8.4e-07  |B3|/|A3|=4.5e-03  angle(A3,B3)=54.0
+  rho=0.03: min leak=2.1e-07  |B3|/|A3|=4.5e-03  angle(A3,B3)=53.3
+== beta 0.003
+turning points
+  rho=0.291  raw=3.7e-03  leak none=1.1976e-04 SSM-alpha=1.4049e-04 data-alpha=1.4081e-04  (a_hat/alpha-1=1.47e-02)  change SSM/data=+0.1730/+0.1758
+  rho=0.280  raw=3.5e-03  leak none=1.2074e-04 SSM-alpha=1.4156e-04 data-alpha=1.4187e-04  (a_hat/alpha-1=1.37e-02)  change SSM/data=+0.1725/+0.1750
+  rho=0.255  raw=3.0e-03  leak none=1.2306e-04 SSM-alpha=1.4411e-04 data-alpha=1.4437e-04  (a_hat/alpha-1=1.15e-02)  change SSM/data=+0.1711/+0.1732
+  rho=0.222  raw=2.3e-03  leak none=1.2596e-04 SSM-alpha=1.4728e-04 data-alpha=1.4748e-04  (a_hat/alpha-1=8.86e-03)  change SSM/data=+0.1693/+0.1709
+  rho=0.185  raw=1.7e-03  leak none=1.2914e-04 SSM-alpha=1.5075e-04 data-alpha=1.5089e-04  (a_hat/alpha-1=6.19e-03)  change SSM/data=+0.1673/+0.1684
+zero crossings
+  rho=0.293  raw=3.8e-03  leak none=2.8582e-04 SSM-alpha=2.2479e-04 data-alpha=2.2389e-04  (a_hat/alpha-1=1.49e-02)  change SSM/data=-0.2135/-0.2167
+  rho=0.282  raw=3.6e-03  leak none=2.8651e-04 SSM-alpha=2.2541e-04 data-alpha=2.2457e-04  (a_hat/alpha-1=1.39e-02)  change SSM/data=-0.2133/-0.2162
+  rho=0.257  raw=3.0e-03  leak none=2.8651e-04 SSM-alpha=2.2508e-04 data-alpha=2.2437e-04  (a_hat/alpha-1=1.17e-02)  change SSM/data=-0.2144/-0.2169
+  rho=0.224  raw=2.4e-03  leak none=2.8720e-04 SSM-alpha=2.2551e-04 data-alpha=2.2496e-04  (a_hat/alpha-1=8.98e-03)  change SSM/data=-0.2148/-0.2167
+  rho=0.186  raw=1.7e-03  leak none=2.8956e-04 SSM-alpha=2.2743e-04 data-alpha=2.2704e-04  (a_hat/alpha-1=6.28e-03)  change SSM/data=-0.2146/-0.2159
+min over psi of |psi^T H3|/|psi^T H1| (complex harmonics):
+  rho=0.27: min leak=4.5e-06  |B3|/|A3|=1.2e-03  angle(A3,B3)=69.2
+  rho=0.17: min leak=1.9e-06  |B3|/|A3|=1.3e-03  angle(A3,B3)=59.7
+  rho=0.11: min leak=8.3e-07  |B3|/|A3|=1.3e-03  angle(A3,B3)=55.9
+  rho=0.06: min leak=2.5e-07  |B3|/|A3|=1.3e-03  angle(A3,B3)=54.0
+  rho=0.03: min leak=6.3e-08  |B3|/|A3|=1.3e-03  angle(A3,B3)=53.3
+== beta 0.001
+turning points
+  rho=0.297  raw=3.9e-03  leak none=4.1521e-05 SSM-alpha=4.7901e-05 data-alpha=4.8001e-05  (a_hat/alpha-1=1.53e-02)  change SSM/data=+0.1537/+0.1561
+  rho=0.293  raw=3.8e-03  leak none=4.1583e-05 SSM-alpha=4.7969e-05 data-alpha=4.8066e-05  (a_hat/alpha-1=1.49e-02)  change SSM/data=+0.1536/+0.1559
+  rho=0.284  raw=3.6e-03  leak none=4.1808e-05 SSM-alpha=4.8210e-05 data-alpha=4.8302e-05  (a_hat/alpha-1=1.41e-02)  change SSM/data=+0.1531/+0.1553
+  rho=0.272  raw=3.3e-03  leak none=4.2015e-05 SSM-alpha=4.8436e-05 data-alpha=4.8521e-05  (a_hat/alpha-1=1.29e-02)  change SSM/data=+0.1528/+0.1549
+  rho=0.255  raw=3.0e-03  leak none=4.2360e-05 SSM-alpha=4.8809e-05 data-alpha=4.8885e-05  (a_hat/alpha-1=1.15e-02)  change SSM/data=+0.1522/+0.1540
+zero crossings
+  rho=0.297  raw=3.9e-03  leak none=8.9311e-05 SSM-alpha=7.0461e-05 data-alpha=7.0173e-05  (a_hat/alpha-1=1.53e-02)  change SSM/data=-0.2111/-0.2143
+  rho=0.294  raw=3.8e-03  leak none=8.9997e-05 SSM-alpha=7.1148e-05 data-alpha=7.0867e-05  (a_hat/alpha-1=1.50e-02)  change SSM/data=-0.2094/-0.2126
+  rho=0.285  raw=3.6e-03  leak none=8.9554e-05 SSM-alpha=7.0648e-05 data-alpha=7.0381e-05  (a_hat/alpha-1=1.42e-02)  change SSM/data=-0.2111/-0.2141
+  rho=0.272  raw=3.4e-03  leak none=9.0745e-05 SSM-alpha=7.1817e-05 data-alpha=7.1572e-05  (a_hat/alpha-1=1.30e-02)  change SSM/data=-0.2086/-0.2113
+  rho=0.256  raw=3.0e-03  leak none=9.1240e-05 SSM-alpha=7.2208e-05 data-alpha=7.1989e-05  (a_hat/alpha-1=1.16e-02)  change SSM/data=-0.2086/-0.2110
+min over psi of |psi^T H3|/|psi^T H1| (complex harmonics):
+  rho=0.27: min leak=1.5e-06  |B3|/|A3|=4.0e-04  angle(A3,B3)=69.2
+  rho=0.17: min leak=6.5e-07  |B3|/|A3|=4.2e-04  angle(A3,B3)=59.7
+  rho=0.11: min leak=2.8e-07  |B3|/|A3|=4.4e-04  angle(A3,B3)=55.9
+  rho=0.06: min leak=8.4e-08  |B3|/|A3|=4.5e-04  angle(A3,B3)=54.0
+  rho=0.03: min leak=2.1e-08  |B3|/|A3|=4.5e-04  angle(A3,B3)=53.3

@@ -1,0 +1,8 @@
+/Users/chelo/.claude-science/orgs/acf59512-d43c-40d7-bc0a-42cd23f66773/workspaces/56f35616-e549-4ba1-9098-4a4cd4f2ef34/ws/python/nl.py:16: RuntimeWarning: The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations.
+  u=fsolve(R,[x20,Th],xtol=1e-13); x20,Th=u
+2-DOF NNM1 a = 3.000, H = 71.220, omega = 1.304172
+(1) x_1 third/first harmonic |X_3|/|X_1| = 0.116453
+(2) naive Rice bias of x_1: Rice(x_1)/omega - 1 = 0.053279
+    harmonic estimate sum_k (k^2-1)|X_k|^2/sum_k |X_k|^2 /2 = 0.054698
+(3) 4-DOF chain linear natural frequencies: 0.63095 1.14929 1.76798 2.01008 ; 3*omega_1 = 1.89284

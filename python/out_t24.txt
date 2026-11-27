@@ -1,0 +1,8 @@
+raw |Xk|/|X1|: {3: '3.3e-02', 5: '2.8e-03', 7: '2.6e-04', 9: '2.4e-05', 11: '2.2e-06'}
+spp= 60 L=0: rel err Sx 1.4e-14, Sv 1.5e-14; 1/lambda sample 1.694657848055, formula 1.694657848055; negative weights at k=[]
+spp= 60 L=3: rel err Sx 1.4e-14, Sv 1.5e-14; 1/lambda sample 1.694657038049, formula 1.694657038049; negative weights at k=[np.int64(5), np.int64(7), np.int64(9), np.int64(11)]
+spp=120 L=0: rel err Sx 7.0e-15, Sv 4.6e-15; 1/lambda sample 1.699312411777, formula 1.699312411777; negative weights at k=[]
+spp=120 L=3: rel err Sx 9.3e-15, Sv 8.6e-15; 1/lambda sample 1.699312164920, formula 1.699312164920; negative weights at k=[np.int64(11), np.int64(13), np.int64(15), np.int64(17)]
+spp=240 L=0: rel err Sx 3.6e-15, Sv 3.8e-15; 1/lambda sample 1.700477649598, formula 1.700477649598; negative weights at k=[]
+spp=240 L=3: rel err Sx 4.5e-15, Sv 4.4e-15; 1/lambda sample 1.700477584786, formula 1.700477584786; negative weights at k=[np.int64(21), np.int64(23), np.int64(25)]
+spp needed for lag 3 to keep w_k>0 up to k_max = 3,5,7: [36, 60, 84]

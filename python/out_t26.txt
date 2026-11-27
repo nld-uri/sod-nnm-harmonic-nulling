@@ -1,0 +1,17 @@
+(1) amplitude drift only: max residual against the frozen orbit
+  alpha=-1e-03: raw 1.43e-02  frozen 1.18e-04
+  alpha=-3e-03: raw 4.35e-02  frozen 1.10e-03
+  alpha=-1e-02: raw 1.54e-01  frozen 1.40e-02
+(2,3) chirp only, and chirp with amplitude drift alpha=-3e-3
+  alpha=0e+00 gamma=1e-05: raw 3.50e-04  fixed-T freeze 3.50e-04  cycle-locked freeze 3.50e-04  warp+freeze 4.88e-15
+  alpha=0e+00 gamma=1e-04: raw 3.50e-03  fixed-T freeze 3.51e-03  cycle-locked freeze 3.51e-03  warp+freeze 3.22e-15
+  alpha=0e+00 gamma=1e-03: raw 3.51e-02  fixed-T freeze 3.59e-02  cycle-locked freeze 3.56e-02  warp+freeze 3.22e-15
+  alpha=-3e-03 gamma=1e-05: raw 4.35e-02  fixed-T freeze 1.10e-03  cycle-locked freeze 1.14e-03  warp+freeze 1.10e-03
+  alpha=-3e-03 gamma=1e-04: raw 4.35e-02  fixed-T freeze 3.73e-03  cycle-locked freeze 3.76e-03  warp+freeze 1.12e-03
+  alpha=-3e-03 gamma=1e-03: raw 4.34e-02  fixed-T freeze 3.98e-02  cycle-locked freeze 3.52e-02  warp+freeze 1.33e-03
+(4) SOD leakage, 2-DOF NNM1 a=0.5, three-period window, chirp only
+  raw |X3|/|X1| = 3.0e-03; no chirp 5.94e-08
+  realistic gamma ~ 2.3e-04 (beta = 0.01)
+  gamma=2.3e-05: raw 6.45e-08  fixed-T freeze 9.57e-08  cycle-locked 5.22e-08  warp only 5.94e-08  warp+freeze 5.94e-08
+  gamma=2.3e-04: raw 5.68e-07  fixed-T freeze 3.69e-06  cycle-locked 6.67e-07  warp only 5.94e-08  warp+freeze 5.94e-08
+  gamma=2.3e-03: raw 5.13e-05  fixed-T freeze 3.39e-04  cycle-locked 5.69e-05  warp only 5.94e-08  warp+freeze 5.94e-08

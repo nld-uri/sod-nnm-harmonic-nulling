@@ -1,0 +1,22 @@
+windows per length: {1.0: 387, 1.37: 386, 2.0: 385, 3.0: 383, 3.37: 382}  total 1923
+H range, 3-period windows: 5.5592e-06 .. 7.6663e-01;  all windows: 5.2221e-06 .. 8.1395e-01
+rho range (all): 1.1426e-03 .. 4.4352e-01
+Omega_SSM - Omega0: min -1.2617e-05  max -1.2380e-05
+alpha over rho<=0.4: (max-min)/|mean| = 1.4032e-03  (rho max in run 0.4435)
+frozen SOD/Omega - 1: min -3.3186e-05  max +1.2488e-05
+   low rho (<0.02): +1.2482e-05 .. +1.2488e-05
+median |freq err| per window length: SOD, sym-corr
+    1.00: 1.0501e-02  5.8729e-03
+    1.37: 6.3665e-02  2.9249e-03
+    2.00: 7.0473e-03  2.8897e-03
+    3.00: 4.9588e-03  1.9037e-03
+    3.37: 2.5964e-02  1.1430e-03
+   SOD range 4.9588e-03 .. 6.3665e-02; sym range 1.1430e-03 .. 5.8729e-03
+smooth-mode angle max (plain and corr, all windows): 3.2624e-02 deg
+   medians over lengths and variants: 2.2572e-05 .. 4.4540e-05 deg
+psi angle windowed vs frozen, H > 1e-2, medians: plain SOD per L | corr per L
+    1.00: n=143  plain 58.2588  corr 56.7087
+    1.37: n=142  plain 59.1124  corr 54.1787
+    2.00: n=142  plain 59.5634  corr 51.4847
+    3.00: n=141  plain 59.7405  corr 44.2031
+    3.37: n=140  plain 58.7136  corr 50.3322

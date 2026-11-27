@@ -1,0 +1,35 @@
+beta=0.001
+(1) synthetic SSM motion, 3 periods from a turning point
+  rho=0.25: none=4.3e-05  scalar=4.9e-05  harmonic=5.5e-05  order=1.3e-06
+  rho=0.15: none=4.3e-05  scalar=5.0e-05  harmonic=5.6e-05  order=5.0e-07
+  rho=0.08: none=4.4e-05  scalar=5.0e-05  harmonic=5.6e-05  order=1.5e-07
+(2) simulated decay, turning-point windows of 3 periods; FFT band-split compensation
+  rho=0.295 raw=3.8e-03: none=4.2e-05  scalar=4.8e-05  band, no comp=3.9e-05  band, k alpha=5.2e-05
+  rho=0.289 raw=3.7e-03: none=4.2e-05  scalar=4.8e-05  band, no comp=3.9e-05  band, k alpha=5.2e-05
+  rho=0.276 raw=3.4e-03: none=4.2e-05  scalar=4.9e-05  band, no comp=4.0e-05  band, k alpha=5.2e-05
+  rho=0.259 raw=3.1e-03: none=4.2e-05  scalar=4.9e-05  band, no comp=4.0e-05  band, k alpha=5.2e-05
+(3) period-differenced freezing on the simulated decay (model-free)
+  rho=0.295: none=4.2e-05  1st order=1.8e-06  2nd order=2.0e-06
+        arbitrary phase: none=1.3e-03  1st order=7.6e-06  2nd order=1.4e-05
+  rho=0.289: none=4.2e-05  1st order=1.7e-06  2nd order=2.0e-06
+        arbitrary phase: none=1.3e-03  1st order=7.9e-06  2nd order=1.4e-05
+  rho=0.276: none=4.2e-05  1st order=1.6e-06  2nd order=1.9e-06
+        arbitrary phase: none=1.3e-03  1st order=2.7e-06  2nd order=5.1e-06
+  rho=0.259: none=4.2e-05  1st order=1.4e-06  2nd order=1.6e-06
+        arbitrary phase: none=1.4e-03  1st order=8.5e-06  2nd order=1.6e-05
+(4) frequency error |w_SOD/Omega-1| (central differences at 126 spp; bias of the difference ~ (w h)^2/6)
+  rho=0.295   turning: none=2.3e-05  frozen(1st)=1.2e-06
+  rho=0.295 arbitrary: none=5.6e-04  frozen(1st)=1.5e-06
+  rho=0.289   turning: none=2.4e-05  frozen(1st)=5.7e-07
+  rho=0.289 arbitrary: none=5.6e-04  frozen(1st)=2.0e-06
+  rho=0.276   turning: none=2.5e-05  frozen(1st)=3.6e-07
+  rho=0.276 arbitrary: none=5.5e-04  frozen(1st)=2.8e-06
+  rho=0.259   turning: none=2.5e-05  frozen(1st)=1.0e-06
+  rho=0.259 arbitrary: none=5.5e-04  frozen(1st)=3.2e-06
+(5) noise, turning-point windows, median of 20 realizations: leakage none / frozen(1st), plain | lag 3
+  rho=0.295 noise=1e-04: plain 1.2e-05 / 4.5e-05 | lag3 2.3e-03 / 2.2e-03
+  rho=0.295 noise=1e-03: plain 1.4e-03 / 1.6e-03 | lag3 2.4e-03 / 2.6e-03
+  rho=0.295 noise=1e-02: plain 2.4e-03 / 2.3e-03 | lag3 6.6e-03 / 6.2e-03
+  rho=0.276 noise=1e-04: plain 1.1e-05 / 4.8e-05 | lag3 2.3e-03 / 2.3e-03
+  rho=0.276 noise=1e-03: plain 1.3e-03 / 1.5e-03 | lag3 2.5e-03 / 2.5e-03
+  rho=0.276 noise=1e-02: plain 2.2e-03 / 2.2e-03 | lag3 6.8e-03 / 2.6e+00
