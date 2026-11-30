@@ -1,28 +1,267 @@
-noise 0e+00: median |w/w_NNM - 1| in energy bins ['[1e-4,1e-2]', '[1e-2,0.5]', '[0.5,10]', '[10,80]']
-   SODsc   1.5e-03  1.3e-03  1.2e-03  8.6e-04
-   SODfl   1.3e-05  1.4e-05  1.5e-04  8.5e-04
-   ZC      1.3e-05  2.2e-05  8.4e-04  2.2e-03
-   PK      1.3e-05  2.9e-05  1.0e-03  1.9e-03
-   HT      3.9e-04  2.8e-05  2.8e-04  1.1e-03
-   SSMfit  1.3e-05  2.9e-05  nan  nan
-noise 1e-04: median |w/w_NNM - 1| in energy bins ['[1e-4,1e-2]', '[1e-2,0.5]', '[0.5,10]', '[10,80]']
-   SODsc   1.4e-03  9.7e-04  1.2e-03  8.6e-04
-   SODfl   2.1e-05  1.4e-05  1.5e-04  8.5e-04
-   ZC      5.2e-05  3.2e-05  8.4e-04  2.2e-03
-   PK      4.8e-05  4.1e-05  1.0e-03  1.9e-03
-   HT      4.1e-04  2.9e-05  2.8e-04  1.1e-03
-   SSMfit  1.0e-05  2.8e-05  nan  nan
-noise 1e-03: median |w/w_NNM - 1| in energy bins ['[1e-4,1e-2]', '[1e-2,0.5]', '[0.5,10]', '[10,80]']
-   SODsc   1.6e-03  1.1e-03  1.2e-03  8.6e-04
-   SODfl   4.0e-04  4.2e-05  1.5e-04  8.5e-04
-   ZC      4.1e-04  9.5e-05  8.6e-04  2.1e-03
-   PK      4.2e-04  1.2e-04  1.0e-03  1.9e-03
-   HT      4.3e-04  3.7e-05  2.9e-04  1.1e-03
-   SSMfit  4.5e-05  5.0e-05  nan  nan
-noise 1e-02: median |w/w_NNM - 1| in energy bins ['[1e-4,1e-2]', '[1e-2,0.5]', '[0.5,10]', '[10,80]']
-   SODsc   4.9e-02  2.1e-03  1.5e-03  9.4e-04
-   SODfl   4.1e-02  9.2e-04  2.7e-04  8.5e-04
-   ZC      5.4e-03  6.1e-04  9.0e-04  2.2e-03
-   PK      4.8e-03  7.9e-04  1.1e-03  1.8e-03
-   HT      1.4e-03  2.0e-04  3.0e-04  1.1e-03
-   SSMfit  1.1e-02  1.8e-02  nan  nan
+Savitzky-Golay (win=25, poly=5, dt=0.05): smoothing -3dB=8.58 rad/s, deriv -3dB=9.66 rad/s
+IC check at a=3.0: exact shape=2.957302697143 (H0=71.220029) vs rounded 2.9573 (H0=71.219910); max |X_exact - X_round| = 9.63e-05, |dH0| = 1.19e-04
+
+=== Primary 2-DOF Benchmark (C = 0.01 K, exact shooting IC a = 3.0) ===
+noise 0e+00: median |w/w_NNM(H) - 1| in energy bins ['[1e-4,1e-2]', '[1e-2,0.5]', '[0.5,10]', '[10,80]']
+   SODsc     1.5e-03  1.3e-03  1.3e-03  8.9e-04
+   SODfl     1.3e-05  1.9e-05  1.8e-04  8.7e-04
+   SODwfl    1.2e-05  1.4e-05  1.0e-04  6.6e-04
+   ZC-lp8    1.3e-05  3.3e-05  1.3e-03  5.0e-03
+   PK-lp8    1.3e-05  4.1e-05  1.5e-03  5.0e-03
+   HT-lp8    1.4e-05  8.6e-05  1.0e-03  3.4e-03
+   POD1-ZC3  1.3e-05  2.5e-05  1.4e-04  4.0e-04
+   POD1-HT   1.4e-05  4.6e-05  3.9e-04  3.7e-04
+   SSMfit    1.4e-05  2.7e-05  1.6e-04  nan
+   SSMfit-ex 1.4e-05  2.8e-05  1.5e-02  2.8e+00
+   SSMfit-rz 1.4e-05  3.3e-05  6.3e-04  nan
+   ZC-lp2    1.3e-05  2.8e-05  8.7e-04  2.2e-03
+   PK-lp2    1.3e-05  3.1e-05  1.0e-03  2.0e-03
+   HT-lp2    1.4e-05  3.4e-05  3.1e-04  9.2e-04
+   [SSMfit domain] train Arms<=0.70 -> H_max=0.535, conv=767/767 (eval_full=1032/1160)
+noise 0e+00 [Arms-ref]: median |w/w_NNM(Arms) - 1| in Arms bins ['[0.01,0.1]', '[0.1,0.7]', '[0.7,2.5]', '[2.5,8.0]']
+   SODsc     1.5e-03  1.2e-03  1.3e-03  1.0e-03
+   SODfl     1.3e-05  3.1e-05  2.3e-04  1.1e-03
+   SODwfl    1.3e-05  2.2e-05  9.2e-05  6.4e-04
+   ZC-lp8    1.3e-05  3.7e-05  1.2e-03  4.7e-03
+   PK-lp8    1.3e-05  4.1e-05  1.6e-03  6.2e-03
+   HT-lp8    1.4e-05  4.5e-05  5.4e-04  2.6e-03
+   POD1-ZC3  1.3e-05  2.5e-05  1.4e-04  4.9e-04
+   POD1-HT   1.3e-05  7.7e-05  9.1e-04  9.7e-04
+   SSMfit    1.4e-05  3.2e-05  nan  nan
+   SSMfit-ex 1.4e-05  3.4e-05  1.6e-02  2.8e+00
+   SSMfit-rz 1.4e-05  3.6e-05  nan  nan
+   ZC-lp2    1.3e-05  3.7e-05  8.1e-04  2.2e-03
+   PK-lp2    1.3e-05  3.5e-05  1.1e-03  2.2e-03
+   HT-lp2    1.4e-05  9.7e-05  1.2e-03  1.7e-03
+noise 1e-04: median |w/w_NNM(H) - 1| in energy bins ['[1e-4,1e-2]', '[1e-2,0.5]', '[0.5,10]', '[10,80]']
+   SODsc     1.4e-03  1.2e-03  1.3e-03  8.9e-04
+   SODfl     2.1e-05  2.1e-05  1.8e-04  8.7e-04
+   SODwfl    1.3e-05  1.4e-05  1.0e-04  6.6e-04
+   ZC-lp8    9.2e-05  4.8e-05  1.3e-03  5.0e-03
+   PK-lp8    3.7e-04  1.1e-04  1.5e-03  5.0e-03
+   HT-lp8    2.8e-05  8.5e-05  1.0e-03  3.4e-03
+   POD1-ZC3  3.3e-05  3.1e-05  1.4e-04  4.0e-04
+   POD1-HT   3.2e-05  4.6e-05  3.9e-04  3.7e-04
+   SSMfit    1.2e-05  2.6e-05  1.7e-04  nan
+   SSMfit-ex 1.2e-05  2.6e-05  2.0e-02  3.3e+00
+   SSMfit-rz 1.2e-05  3.2e-05  6.6e-04  nan
+   ZC-lp2    5.2e-05  3.0e-05  8.7e-04  2.2e-03
+   PK-lp2    4.7e-05  3.8e-05  1.1e-03  2.0e-03
+   HT-lp2    1.8e-05  3.4e-05  3.1e-04  9.2e-04
+   (non-PD windows: SODfl 0.0%, SODwfl 0.0%)
+noise 1e-03: median |w/w_NNM(H) - 1| in energy bins ['[1e-4,1e-2]', '[1e-2,0.5]', '[0.5,10]', '[10,80]']
+   SODsc     1.5e-03  1.1e-03  1.3e-03  8.8e-04
+   SODfl     4.0e-04  4.3e-05  1.8e-04  8.7e-04
+   SODwfl    4.1e-04  2.2e-05  1.0e-04  6.6e-04
+   ZC-lp8    8.3e-04  1.8e-04  1.3e-03  5.0e-03
+   PK-lp8    3.3e-03  4.6e-04  1.5e-03  5.0e-03
+   HT-lp8    2.3e-04  1.1e-04  9.9e-04  3.4e-03
+   POD1-ZC3  3.8e-04  8.8e-05  1.4e-04  3.9e-04
+   POD1-HT   3.0e-04  6.7e-05  3.8e-04  3.7e-04
+   SSMfit    8.3e-05  5.0e-05  1.1e-03  nan
+   SSMfit-ex 8.3e-05  5.3e-05  6.1e-02  5.8e-01
+   SSMfit-rz 8.3e-05  5.4e-05  9.0e-04  nan
+   ZC-lp2    4.1e-04  9.4e-05  8.9e-04  2.2e-03
+   PK-lp2    4.2e-04  1.2e-04  1.0e-03  2.0e-03
+   HT-lp2    1.2e-04  4.8e-05  3.1e-04  9.2e-04
+   (non-PD windows: SODfl 0.0%, SODwfl 0.0%)
+noise 1e-02: median |w/w_NNM(H) - 1| in energy bins ['[1e-4,1e-2]', '[1e-2,0.5]', '[0.5,10]', '[10,80]']
+   SODsc     4.6e-02  2.1e-03  1.5e-03  9.5e-04
+   SODfl     4.1e-02  9.1e-04  2.5e-04  8.7e-04
+   SODwfl    4.0e-02  8.4e-04  1.3e-04  6.6e-04
+   ZC-lp8    1.0e-02  1.3e-03  1.4e-03  5.1e-03
+   PK-lp8    4.2e-02  4.4e-03  2.7e-03  5.3e-03
+   HT-lp8    2.7e-03  4.2e-04  1.0e-03  3.5e-03
+   POD1-ZC3  3.2e-03  5.5e-04  1.7e-04  3.8e-04
+   POD1-HT   2.9e-03  4.4e-04  4.0e-04  3.9e-04
+   SSMfit    6.9e-03  1.4e-02  1.6e-01  nan
+   SSMfit-ex 6.9e-03  1.4e-02  2.8e+00  5.7e+00
+   SSMfit-rz 6.9e-03  1.6e-02  1.6e-01  nan
+   ZC-lp2    5.4e-03  6.4e-04  9.0e-04  2.3e-03
+   PK-lp2    4.8e-03  7.8e-04  1.2e-03  1.9e-03
+   HT-lp2    1.5e-03  2.0e-04  3.3e-04  9.6e-04
+   (non-PD windows: SODfl 0.0%, SODwfl 0.0%)
+
+=== Second Damping 2-DOF (C = 0.003 K, Tend = 4000) ===
+noise 0e+00: median |w/w_NNM(H) - 1| in energy bins ['[1e-4,1e-2]', '[1e-2,0.5]', '[0.5,10]', '[10,80]']
+   SODsc     1.3e-03  9.8e-04  1.8e-03  1.9e-03
+   SODfl     1.4e-06  2.0e-05  6.2e-04  6.4e-03
+   SODwfl    1.4e-06  1.4e-05  3.4e-04  2.9e-03
+   ZC-lp8    2.0e-06  7.6e-05  3.9e-03  1.8e-02
+   PK-lp8    3.0e-06  1.4e-04  4.9e-03  2.5e-02
+   HT-lp8    4.7e-06  5.4e-05  1.4e-03  1.0e-02
+   POD1-ZC3  1.5e-06  1.8e-05  1.5e-04  2.0e-03
+   POD1-HT   3.5e-06  2.5e-05  3.4e-04  2.2e-03
+   SSMfit    2.3e-06  1.8e-05  2.5e-04  nan
+   SSMfit-ex 2.3e-06  1.8e-05  1.6e-02  2.7e+00
+   SSMfit-rz 2.4e-06  1.9e-05  8.1e-04  nan
+   ZC-lp2    1.8e-06  5.8e-05  2.7e-03  6.8e-03
+   PK-lp2    2.5e-06  1.0e-04  3.4e-03  1.0e-02
+   HT-lp2    3.2e-06  2.5e-05  9.5e-04  4.3e-03
+   [SSMfit domain] train Arms<=0.70 -> H_max=0.543, conv=2617/2617 (eval_full=3481/3960)
+noise 0e+00 [Arms-ref]: median |w/w_NNM(Arms) - 1| in Arms bins ['[0.01,0.1]', '[0.1,0.7]', '[0.7,2.5]', '[2.5,8.0]']
+   SODsc     1.3e-03  1.1e-03  1.5e-03  1.5e-03
+   SODfl     1.4e-06  2.2e-05  5.5e-04  6.9e-03
+   SODwfl    1.5e-06  1.7e-05  3.5e-04  3.4e-03
+   ZC-lp8    2.0e-06  6.9e-05  3.7e-03  1.8e-02
+   PK-lp8    3.0e-06  1.4e-04  5.3e-03  2.6e-02
+   HT-lp8    3.2e-06  6.1e-05  1.4e-03  1.0e-02
+   POD1-ZC3  1.5e-06  2.2e-05  1.5e-04  2.3e-03
+   POD1-HT   3.4e-06  8.7e-05  9.5e-04  2.5e-03
+   SSMfit    2.3e-06  3.3e-05  nan  nan
+   SSMfit-ex 2.3e-06  3.3e-05  1.6e-02  2.8e+00
+   SSMfit-rz 2.3e-06  4.4e-05  nan  nan
+   ZC-lp2    1.8e-06  5.2e-05  2.5e-03  6.8e-03
+   PK-lp2    2.6e-06  1.1e-04  3.5e-03  1.0e-02
+   HT-lp2    3.4e-06  1.1e-04  1.4e-03  4.5e-03
+noise 1e-03: median |w/w_NNM(H) - 1| in energy bins ['[1e-4,1e-2]', '[1e-2,0.5]', '[0.5,10]', '[10,80]']
+   SODsc     1.5e-03  9.6e-04  1.8e-03  1.9e-03
+   SODfl     4.0e-04  5.8e-05  6.1e-04  6.4e-03
+   SODwfl    4.3e-04  2.6e-05  3.4e-04  2.9e-03
+   ZC-lp8    9.2e-04  2.5e-04  3.9e-03  1.8e-02
+   PK-lp8    4.0e-03  7.6e-04  5.1e-03  2.5e-02
+   HT-lp8    2.5e-04  1.0e-04  1.4e-03  1.0e-02
+   POD1-ZC3  3.7e-04  6.4e-05  1.5e-04  2.0e-03
+   POD1-HT   3.1e-04  8.1e-05  3.3e-04  2.2e-03
+   SSMfit    2.0e-05  3.6e-05  5.4e-04  nan
+   SSMfit-ex 2.0e-05  3.5e-05  4.6e-02  2.4e+00
+   SSMfit-rz 2.0e-05  3.9e-05  1.1e-03  nan
+   ZC-lp2    4.7e-04  1.6e-04  2.7e-03  6.8e-03
+   PK-lp2    5.3e-04  2.0e-04  3.4e-03  1.0e-02
+   HT-lp2    1.3e-04  5.1e-05  9.5e-04  4.3e-03
+   (non-PD windows: SODfl 0.0%, SODwfl 0.0%)
+noise 1e-02: median |w/w_NNM(H) - 1| in energy bins ['[1e-4,1e-2]', '[1e-2,0.5]', '[0.5,10]', '[10,80]']
+   SODsc     5.3e-02  1.9e-03  1.6e-03  1.9e-03
+   SODfl     3.8e-02  9.3e-04  6.5e-04  6.4e-03
+   SODwfl    4.0e-02  7.9e-04  3.5e-04  2.9e-03
+   ZC-lp8    9.0e-03  1.4e-03  3.9e-03  1.8e-02
+   PK-lp8    5.4e-02  5.4e-03  5.5e-03  2.5e-02
+   HT-lp8    2.7e-03  4.3e-04  1.4e-03  1.0e-02
+   POD1-ZC3  3.8e-03  4.9e-04  2.5e-04  2.0e-03
+   POD1-HT   3.2e-03  4.8e-04  3.7e-04  2.2e-03
+   SSMfit    1.0e-02  1.5e-02  5.1e-02  nan
+   SSMfit-ex 1.0e-02  1.5e-02  2.6e+00  7.9e+00
+   SSMfit-rz 1.0e-02  1.5e-02  6.0e-02  nan
+   ZC-lp2    4.3e-03  7.3e-04  2.6e-03  6.9e-03
+   PK-lp2    4.6e-03  8.2e-04  3.3e-03  1.0e-02
+   HT-lp2    1.3e-03  2.2e-04  9.5e-04  4.4e-03
+   (non-PD windows: SODfl 0.0%, SODwfl 0.0%)
+
+=== Second Damping 2-DOF (C = 0.02 K, Tend = 600) ===
+noise 0e+00: median |w/w_NNM(H) - 1| in energy bins ['[1e-4,1e-2]', '[1e-2,0.5]', '[0.5,10]', '[10,80]']
+   SODsc     2.2e-03  2.5e-03  7.4e-04  1.8e-03
+   SODfl     4.9e-05  4.0e-05  7.8e-05  3.8e-04
+   SODwfl    4.8e-05  3.6e-05  8.5e-05  1.7e-04
+   ZC-lp8    5.1e-05  5.9e-05  2.7e-04  1.3e-03
+   PK-lp8    5.0e-05  5.7e-05  4.0e-04  1.9e-03
+   HT-lp8    4.7e-05  1.3e-04  9.0e-04  5.7e-03
+   POD1-ZC3  5.0e-05  7.1e-05  3.6e-04  2.8e-04
+   POD1-HT   4.8e-05  1.1e-04  9.7e-05  1.1e-03
+   SSMfit    5.1e-05  6.4e-05  1.2e-04  nan
+   SSMfit-ex 5.1e-05  6.7e-05  1.7e-02  2.5e+00
+   SSMfit-rz 5.1e-05  7.2e-05  4.9e-04  nan
+   ZC-lp2    5.1e-05  5.9e-05  1.9e-04  5.5e-04
+   PK-lp2    5.0e-05  5.6e-05  3.2e-04  6.9e-04
+   HT-lp2    4.9e-05  7.9e-05  3.3e-04  5.2e-04
+   [SSMfit domain] train Arms<=0.70 -> H_max=0.536, conv=373/373 (eval_full=502/560)
+noise 0e+00 [Arms-ref]: median |w/w_NNM(Arms) - 1| in Arms bins ['[0.01,0.1]', '[0.1,0.7]', '[0.7,2.5]', '[2.5,8.0]']
+   SODsc     2.2e-03  2.5e-03  1.0e-03  2.6e-03
+   SODfl     5.1e-05  7.2e-05  3.6e-04  6.5e-04
+   SODwfl    4.9e-05  3.5e-05  2.5e-04  4.7e-04
+   ZC-lp8    5.1e-05  6.2e-05  3.2e-04  1.2e-03
+   PK-lp8    5.0e-05  6.4e-05  4.4e-04  2.3e-03
+   HT-lp8    5.2e-05  4.4e-05  9.6e-04  3.4e-03
+   POD1-ZC3  5.0e-05  6.9e-05  3.2e-04  2.3e-04
+   POD1-HT   5.4e-05  5.8e-05  1.7e-03  8.1e-04
+   SSMfit    5.1e-05  9.5e-05  nan  nan
+   SSMfit-ex 5.1e-05  9.1e-05  1.8e-02  2.6e+00
+   SSMfit-rz 5.1e-05  1.1e-04  nan  nan
+   ZC-lp2    5.1e-05  6.2e-05  2.8e-04  5.5e-04
+   PK-lp2    5.0e-05  6.4e-05  2.7e-04  6.2e-04
+   HT-lp2    5.5e-05  8.0e-05  2.0e-03  1.4e-03
+noise 1e-03: median |w/w_NNM(H) - 1| in energy bins ['[1e-4,1e-2]', '[1e-2,0.5]', '[0.5,10]', '[10,80]']
+   SODsc     1.3e-03  1.7e-03  7.5e-04  1.8e-03
+   SODfl     3.6e-04  3.4e-05  7.5e-05  3.8e-04
+   SODwfl    4.1e-04  4.7e-05  8.5e-05  1.6e-04
+   ZC-lp8    1.0e-03  1.5e-04  2.6e-04  1.3e-03
+   PK-lp8    3.9e-03  5.3e-04  5.7e-04  1.9e-03
+   HT-lp8    2.4e-04  1.5e-04  9.0e-04  5.7e-03
+   POD1-ZC3  2.9e-04  9.8e-05  3.6e-04  2.7e-04
+   POD1-HT   2.7e-04  1.2e-04  1.1e-04  1.1e-03
+   SSMfit    2.0e-04  8.3e-05  2.6e-03  nan
+   SSMfit-ex 2.0e-04  9.3e-05  1.8e-01  3.0e+00
+   SSMfit-rz 2.0e-04  9.6e-05  2.2e-03  nan
+   ZC-lp2    3.6e-04  8.8e-05  1.9e-04  5.5e-04
+   PK-lp2    5.1e-04  1.1e-04  3.2e-04  6.9e-04
+   HT-lp2    1.2e-04  9.3e-05  3.3e-04  5.2e-04
+   (non-PD windows: SODfl 0.0%, SODwfl 0.0%)
+noise 1e-02: median |w/w_NNM(H) - 1| in energy bins ['[1e-4,1e-2]', '[1e-2,0.5]', '[0.5,10]', '[10,80]']
+   SODsc     3.8e-02  2.9e-03  8.6e-04  1.8e-03
+   SODfl     3.4e-02  9.1e-04  1.4e-04  3.5e-04
+   SODwfl    3.2e-02  8.9e-04  1.7e-04  1.6e-04
+   ZC-lp8    7.4e-03  1.2e-03  4.6e-04  1.3e-03
+   PK-lp8    4.8e-02  6.1e-03  1.3e-03  1.7e-03
+   HT-lp8    1.9e-03  4.1e-04  9.0e-04  5.6e-03
+   POD1-ZC3  2.0e-03  5.9e-04  3.3e-04  2.7e-04
+   POD1-HT   2.6e-03  4.8e-04  1.8e-04  1.1e-03
+   SSMfit    3.6e-03  1.2e-02  3.3e-02  nan
+   SSMfit-ex 3.7e-03  1.2e-02  2.0e+00  5.4e+00
+   SSMfit-rz 3.6e-03  1.2e-02  4.6e-02  nan
+   ZC-lp2    4.5e-03  6.5e-04  2.8e-04  6.0e-04
+   PK-lp2    4.1e-03  5.9e-04  3.8e-04  6.7e-04
+   HT-lp2    1.2e-03  2.2e-04  3.3e-04  4.9e-04
+   (non-PD windows: SODfl 0.0%, SODwfl 0.0%)
+
+=== 3-DOF Asymmetric Chain (C = 0.005 K, w_lin = [0.7535 1.5951 1.9189], E0 = 36.44, Eend = 5.92e-04) ===
+3-DOF noise 0e+00: median |w/w_NNM(H) - 1| in ['[1e-3,0.05]', '[0.05,0.5]', '[0.5,5]', '[5,40]']
+   SODsc     5.3e-03  3.8e-03  1.0e-03  2.0e-03
+   SODfl     3.4e-06  3.6e-05  9.2e-05  2.7e-05
+   SODwfl    3.3e-06  3.5e-05  8.6e-05  2.9e-05
+   ZC-lp8    3.6e-06  3.9e-05  9.8e-05  4.2e-04
+   PK-lp8    3.7e-06  4.1e-05  1.0e-04  1.1e-04
+   HT-lp8    1.4e-05  4.9e-04  2.5e-03  8.5e-03
+   POD1-ZC3  4.6e-06  4.0e-05  9.7e-05  3.2e-05
+   POD1-HT   8.2e-06  9.6e-05  3.8e-04  7.9e-04
+   SSMfit    4.2e-06  3.8e-05  nan  nan
+   ZC-nb     3.6e-06  4.0e-05  1.0e-04  9.7e-05
+   PK-nb     3.7e-06  4.0e-05  9.7e-05  3.2e-05
+   HT-nb     7.3e-06  4.5e-05  1.1e-04  8.4e-05
+3-DOF noise 1e-04: median |w/w_NNM(H) - 1| in ['[1e-3,0.05]', '[0.05,0.5]', '[0.5,5]', '[5,40]']
+   SODsc     1.7e-03  1.4e-03  1.0e-03  2.0e-03
+   SODfl     9.1e-06  3.7e-05  9.1e-05  2.7e-05
+   SODwfl    6.0e-06  3.5e-05  8.6e-05  3.0e-05
+   ZC-lp8    3.4e-05  4.4e-05  9.6e-05  4.2e-04
+   PK-lp8    2.1e-04  6.6e-05  9.9e-05  1.1e-04
+   HT-lp8    3.6e-05  4.9e-04  2.5e-03  8.5e-03
+   POD1-ZC3  1.3e-05  4.0e-05  9.8e-05  3.2e-05
+   POD1-HT   1.9e-05  9.5e-05  3.8e-04  7.9e-04
+   SSMfit    7.5e-06  3.4e-05  nan  nan
+   ZC-nb     1.9e-05  4.0e-05  1.0e-04  9.7e-05
+   PK-nb     1.9e-05  4.1e-05  9.7e-05  3.3e-05
+   HT-nb     1.2e-05  4.5e-05  1.1e-04  8.4e-05
+3-DOF noise 1e-03: median |w/w_NNM(H) - 1| in ['[1e-3,0.05]', '[0.05,0.5]', '[0.5,5]', '[5,40]']
+   SODsc     1.6e-03  1.3e-03  1.2e-03  1.9e-03
+   SODfl     6.6e-05  3.1e-05  9.4e-05  2.7e-05
+   SODwfl    5.2e-05  3.0e-05  8.7e-05  2.8e-05
+   ZC-lp8    3.5e-04  1.0e-04  8.9e-05  4.0e-04
+   PK-lp8    1.9e-03  4.5e-04  1.3e-04  1.3e-04
+   HT-lp8    1.1e-04  4.8e-04  2.5e-03  8.5e-03
+   POD1-ZC3  9.5e-05  4.9e-05  9.7e-05  3.2e-05
+   POD1-HT   1.1e-04  1.0e-04  3.8e-04  7.9e-04
+   SSMfit    6.1e-05  8.6e-05  nan  nan
+   ZC-nb     1.5e-04  6.4e-05  9.9e-05  9.8e-05
+   PK-nb     1.8e-04  6.3e-05  9.6e-05  3.1e-05
+   HT-nb     4.5e-05  4.6e-05  1.1e-04  8.3e-05
+3-DOF noise 1e-02: median |w/w_NNM(H) - 1| in ['[1e-3,0.05]', '[0.05,0.5]', '[0.5,5]', '[5,40]']
+   SODsc     1.0e-02  1.5e-03  1.2e-03  1.6e-03
+   SODfl     4.7e-03  2.2e-04  6.9e-05  3.7e-05
+   SODwfl    4.7e-03  2.2e-04  5.3e-05  3.3e-05
+   ZC-lp8    3.6e-03  8.3e-04  3.9e-04  5.9e-04
+   PK-lp8    2.5e-02  3.9e-03  9.6e-04  3.1e-04
+   HT-lp8    1.1e-03  5.6e-04  2.5e-03  8.4e-03
+   POD1-ZC3  1.1e-03  2.5e-04  1.2e-04  4.9e-05
+   POD1-HT   9.9e-04  2.6e-04  4.1e-04  8.1e-04
+   SSMfit    4.0e-03  2.0e-02  nan  nan
+   ZC-nb     1.6e-03  3.7e-04  1.6e-04  1.5e-04
+   PK-nb     1.7e-03  3.9e-04  1.6e-04  1.1e-04
+   HT-nb     4.6e-04  1.2e-04  1.2e-04  8.2e-05

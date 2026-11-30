@@ -14,7 +14,9 @@ from scipy.integrate import solve_ivp
 from nl import nnm_backbone, f
 import plotprefs as pp
 
-OUT = os.environ.get("GA_OUT", "../SOD-NNM")
+H = os.path.dirname(os.path.abspath(__file__))
+_default_out = os.path.join(H, "..", "SOD-NNM") if os.path.isdir(os.path.join(H, "..", "SOD-NNM")) else os.path.join(H, "..", "figures")
+OUT = os.environ.get("GA_OUT", _default_out)
 pp.apply_preferences(sizes=(9, 9, 8)); c = pp.MATLAB
 plt.rcParams.update({"axes.linewidth": 0.6, "xtick.major.width": 0.6, "ytick.major.width": 0.6,
                      "xtick.minor.width": 0.4, "ytick.minor.width": 0.4, "legend.fontsize": 7.5})
@@ -47,10 +49,10 @@ J["panels"]["b"] = {"n_orbits": int(len(D)), "all_R_le_rho": bool(np.all(R <= rh
 
 # ---------- (c) frequency-energy plot from one damped decay (mkfig_fep.py data) ----------
 BB1, BB2 = pickle.load(open('bb.pkl', 'rb'))
-S = pickle.load(open('run28_baselines.pkl', 'rb')); E, w = S[(0, 0, 'SODfl')]
+S = pickle.load(open('run28_baselines.pkl', 'rb')); E, w = S[(0, 0, 'SODwfl')]
 Ep, wp = E[::2], w[::2]
 fb = lambda e: np.interp(np.log(e), np.log(BB1[:, 0]), BB1[:, 1]); err = np.abs(w / fb(E) - 1)
-J["panels"]["c"] = {"decay": "C=0.01K, from H=71, noise-free (label)", "estimator": "SOD closed, frozen, lag 3",
+J["panels"]["c"] = {"decay": "C=0.01K, from H=71, noise-free (label)", "estimator": "SOD closed, warped, frozen, lag 3",
                     "backbone_E": BB1[:, 0].tolist(), "backbone_omega": BB1[:, 1].tolist(),
                     "SOD_E_plotted": Ep.tolist(), "SOD_omega_plotted": wp.tolist(),
                     "SOD_E_range": [float(E.min()), float(E.max())],
@@ -63,14 +65,14 @@ cv2 = pp.cvd_check([c['blue'], c['orange'], c['darkgreen']]); J["cvd_check_panel
 fig = plt.figure(figsize=(174 * mm, 72 * mm))
 L, Wd, gap, bot, ht = 0.082, 0.235, 0.095, 0.135, 0.665
 ax = [fig.add_axes([L + j * (Wd + gap), bot, Wd, ht]) for j in range(3)]
-titles = [r"On a nonlinear normal mode," "\n" r"SOD's smoothest coordinate" "\n" r"nearly cancels the 3rd harmonic,",
+titles = [r"On an isolated NNM," "\n" r"SOD's smoothest coordinate" "\n" r"nearly cancels the 3rd harmonic,",
           r"a variational bound" "\n" r"caps what leaks" "\n" r"through,",
-          r"so SOD reads the backbone" "\n" r"curve from one damped" "\n" r"free decay."]
+          r"so closed, frozen, lagged SOD" "\n" r"tracks the backbone along" "\n" r"damped decays."]
 J["titles"] = [t.replace("\n", " ") for t in titles]
 
 A = ax[0]; wb = 0.26
 for j, (key, lab, col) in enumerate([("x1", r"$x_1$", c['blue']), ("x2", r"$x_2$", c['orange']),
-                                     ("smooth", r"smooth, $\bm{\psi}_1^{\mathsf T}\bm{x}$", c['darkgreen'])]):
+                                     ("smooth", r"smooth, $\bm{\psi}_1^{\mathsf{T}}\bm{x}$", c['darkgreen'])]):
     A.bar(np.arange(len(ks)) + (j - 1) * wb, ratios[key], width=wb * 0.95, color=col, label=lab, log=True)
 A.set_xticks(np.arange(len(ks))); A.set_xticklabels([str(k) for k in ks]); A.set_xlabel(r"harmonic $k$")
 A.set_ylabel(r"$|X_k|/|X_1|$"); A.set_ylim(1e-9, 1e5); A.set_yticks([1e-8, 1e-6, 1e-4, 1e-2, 1])
@@ -91,10 +93,10 @@ J["panels"]["b"]["label_tightness_range_2dp"] = ["%.2f" % (R / rho).min(), "%.2f
 B.legend(frameon=False, loc="lower right", fontsize=7, handletextpad=0.1, borderaxespad=0.15, labelspacing=0.15, handlelength=1.2)
 
 C = ax[2]
-C.semilogx(BB1[:, 0], BB1[:, 1], 'k-', lw=1.0, label="NNM backbone")
-C.semilogx(Ep, wp, 'o', ms=3.0, mfc='none', mew=0.7, color=c['blue'], label="SOD, one decay")
-C.set_xlim(1e-4, 1e2); C.set_xlabel(r"energy $H$"); C.set_ylabel(r"frequency $\omega$")
-C.legend(frameon=False, loc="upper left", fontsize=7, handlelength=1.4, borderaxespad=0.2)
+C.semilogx(BB1[:, 0], BB1[:, 1], 'k-', lw=1.0, label="NNM1 backbone")
+C.semilogx(Ep, wp, 'o', ms=3.0, mfc='none', mew=0.7, color=c['blue'], label="SOD (warped, lag 3)")
+C.set_xlim(1e-4, 1e2); C.set_ylim(0.985, 1.355); C.set_xlabel(r"energy $H$"); C.set_ylabel(r"frequency $\omega$")
+C.legend(frameon=False, loc="upper left", fontsize=6.5, handlelength=1.2, borderaxespad=0.2)
 
 for k, (axk, t) in enumerate(zip(ax, titles)):
     axk.set_title(t, fontsize=9, loc="left", x=-0.22, pad=5, linespacing=1.15)
