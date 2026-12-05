@@ -1,8 +1,8 @@
 # Harmonic nulling of nonlinear normal modes by smooth orthogonal decomposition: code and stored results
 
-Code, stored outputs and figure data for the article *Harmonic nulling of nonlinear normal modes by smooth orthogonal decomposition* by David Chelidze (Nonlinear Dynamics Laboratory, University of Rhode Island), prepared for *Nonlinear Dynamics*. (Companion theory paper with Jason Smith: *Why damping biases smooth orthogonal decomposition: circulation, forcing mismatch, finite windows, and noise*, submitted to the *Journal of Sound and Vibration*.)
+Code, stored outputs and figure data for the article *Harmonic nulling of nonlinear normal modes by smooth orthogonal decomposition* by David Chelidze (Nonlinear Dynamics Laboratory, University of Rhode Island), submitted to *Nonlinear Dynamics*. (Companion theory paper with Jason Smith: *Why damping biases smooth orthogonal decomposition: circulation, forcing mismatch, finite windows, and noise*, in preparation for the *Journal of Sound and Vibration*.)
 
-Archive: Zenodo, https://doi.org/10.5281/zenodo.24573788 (DOI reserved; the record is published from this repository's contents at submission).
+Archive: Zenodo, https://doi.org/10.5281/zenodo.24573788.
 License: MIT (`LICENSE`). Citation: `CITATION.cff`.
 
 Every number, table and figure of the article is produced from the models by the scripts in `python/`. There are no measured data.
